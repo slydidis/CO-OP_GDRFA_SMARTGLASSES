@@ -1,0 +1,12 @@
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+Pillow>=9.5.0
+fiftyone>=0.24.0
+
+# Optional live face gallery match (live_face_gallery_match.py); no MSVC build tools needed
+onnxruntime>=1.16.0
+# Live GPU (ArcFace + YuNet on RTX 4060): pip uninstall onnxruntime -y && pip install onnxruntime-gpu

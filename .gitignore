@@ -1,0 +1,59 @@
+# --- Datasets and galleries (not pushed to GitHub) ---
+Dataset/
+Dataset_extra/
+Face Dataset/
+NOsus/
+add_drop sign/
+violator_gallery/
+open_set_cache/
+
+# --- Trained models and large binaries ---
+*.pth
+*.pt
+*.onnx
+*.pkl
+*.h5
+*.ckpt
+*.safetensors
+
+# --- Logs and runtime output ---
+*.log
+
+# --- Images and video (dataset media) ---
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.webp
+*.tif
+*.tiff
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# --- IDE / OS ---
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- FiftyOne / ML caches ---
+.fiftyone/
+.cache/
